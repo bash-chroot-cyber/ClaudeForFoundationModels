@@ -26,7 +26,10 @@ Use Claude as a server-side language model through Apple's [Foundation Models](h
 - Xcode 27 (beta).
 - A credential: an App Attest client ID from the Anthropic console, or an API key for simulator development. See [Authentication](#authentication).
 
-## Installation
+## Installation Git Clone
+git clone https://github.com/bash-chroot-cyber/ClaudeForFoundationModels.git
+
+
 
 Add the package to your `Package.swift`:
 
